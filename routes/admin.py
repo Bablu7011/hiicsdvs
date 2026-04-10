@@ -1,5 +1,5 @@
 from flask import Blueprint, g, escape, session, redirect, render_template, request, jsonify, Response
-from app import DAO
+from extensions import DAO
 from Misc.functions import *
 
 from Controllers.AdminManager import AdminManager
